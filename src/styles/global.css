@@ -1,5 +1,5 @@
 /* ============================================================
-   style.css — all visuals for the portfolio
+   global.css — all visuals for the portfolio
    Edit colors in :root below to retheme the whole site.
    ============================================================ */
 
@@ -68,8 +68,6 @@ code {
 }
 strong { font-weight: 600; color: var(--text); }
 em { font-style: italic; color: var(--accent-strong); }
-
-.is-hidden { display: none !important; }
 
 /* ---------- Ambient background ---------- */
 .ambient {
@@ -734,8 +732,6 @@ body.nav-open .nav-toggle span:last-child {
 .site-footer p { margin: 0; }
 
 /* ---------- Modal ---------- */
-.modal[hidden] { display: none; }
-
 .modal {
   position: fixed;
   inset: 0;
@@ -859,7 +855,6 @@ body.nav-open .nav-toggle span:last-child {
   transform: translateY(0);
 }
 
-/* Stagger children a bit via nth delay when visible */
 .reveal.is-visible:nth-child(2) { transition-delay: 0.05s; }
 .reveal.is-visible:nth-child(3) { transition-delay: 0.1s; }
 .reveal.is-visible:nth-child(4) { transition-delay: 0.15s; }
