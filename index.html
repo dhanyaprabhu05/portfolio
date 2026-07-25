@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dhanya Prabhu — Computer Science student at PES University. Portfolio of AI, systems, and networking projects." />
+  <title>Dhanya Prabhu — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles: all visual design lives in css/style.css -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Soft ambient glow + grain overlay (decorative, controlled by CSS/JS) -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__orb ambient__orb--a"></div>
+    <div class="ambient__orb ambient__orb--b"></div>
+    <div class="ambient__grain"></div>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ========== NAV ========== -->
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Home">
+      <span class="logo__mark">DP</span>
+      <span class="logo__name">Dhanya Prabhu</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="nav__resume" href="Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <!-- GitHub profile link: shown only when config.githubProfile is set in js/config.js -->
+      <a class="nav__github is-hidden" data-link="github-profile" href="#" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <p class="hero__eyebrow reveal">
+        <span class="pulse-dot"></span>
+        Available for opportunities
+      </p>
+
+      <h1 class="hero__title reveal">
+        <span class="hero__line">Dhanya</span>
+        <span class="hero__line hero__line--accent">Prabhu</span>
+      </h1>
+
+      <p class="hero__sub reveal">
+        Computer Science @ PES University — building at the edge of
+        <em>AI</em>, <em>systems</em>, and <em>networks</em>.
+      </p>
+
+      <div class="hero__actions reveal">
+        <a class="btn btn--primary" href="#projects">View projects</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+
+      <dl class="hero__meta reveal">
+        <div>
+          <dt>Based in</dt>
+          <dd>Bengaluru</dd>
+        </div>
+        <div>
+          <dt>CGPA</dt>
+          <dd>8.76</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>AI · Systems · Net</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section about">
+      <div class="section__head reveal">
+        <p class="section__index">01</p>
+        <h2 class="section__title">About</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__copy reveal">
+          <p>
+            I'm a B.Tech Computer Science student at
+            <strong>PES University, Electronic City</strong>, with foundations in
+            systems, networking, databases, and artificial intelligence.
+          </p>
+          <p>
+            I like building things that move from idea → working system:
+            socket apps, AI evaluation pipelines, multilingual speech models,
+            and data-backed tools people can actually use.
+          </p>
+          <p class="about__note">
+            This site is the front door. Each project card opens a deeper write-up.
+            GitHub links will appear here once repos are ready —
+            edit <code>js/config.js</code> to plug them in.
+          </p>
+        </div>
+
+        <aside class="about__aside reveal">
+          <h3>Education</h3>
+          <article class="edu-card">
+            <p class="edu-card__school">PES University</p>
+            <p class="edu-card__degree">B.Tech CSE · 2023–2027</p>
+            <p class="edu-card__meta">CGPA 8.76 · CNR Scholarship (top 20%, 3 sems)</p>
+          </article>
+          <article class="edu-card">
+            <p class="edu-card__school">St. Aloysius PU College</p>
+            <p class="edu-card__degree">Class XII (PCMC) · 2021–2023</p>
+            <p class="edu-card__meta">95.6%</p>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section experience">
+      <div class="section__head reveal">
+        <p class="section__index">02</p>
+        <h2 class="section__title">Experience</h2>
+      </div>
+
+      <article class="exp-card reveal">
+        <div class="exp-card__meta">
+          <p class="exp-card__role">AI Intern</p>
+          <p class="exp-card__org">Manipal Dot Net Pvt. Ltd.</p>
+          <p class="exp-card__dates">Jun 2026 – Jul 2026</p>
+        </div>
+        <ul class="exp-card__bullets">
+          <li>Built an AI-assisted system for automated evaluation of clinical student notes and patient interactions.</li>
+          <li>Fine-tuned and evaluated open-source LLMs to improve grading accuracy against faculty evaluations.</li>
+          <li>Designed evaluation pipelines for transcript analysis, rubric-based scoring, and automated feedback.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">LLMs</span>
+          <span class="tag">Fine-tuning</span>
+          <span class="tag">NLP</span>
+          <span class="tag">Evaluation Pipelines</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========== PROJECTS ==========
+         Each card has data-project="id" matching keys in js/config.js
+         To ADD a new project later:
+           1. Duplicate a <article class="project-card"> ... </article>
+           2. Change data-project to a new id
+           3. Add matching HTML inside <div class="modal__panels"> below
+           4. Add the id + GitHub URL in js/config.js
+    ========== -->
+    <section id="projects" class="section projects">
+      <div class="section__head reveal">
+        <p class="section__index">03</p>
+        <h2 class="section__title">Projects</h2>
+        <p class="section__lead">Click a card for architecture, challenges, and (soon) source links.</p>
+      </div>
+
+      <div class="project-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal" data-project="voice-cloning" tabindex="0" role="button" aria-label="Open Multilingual Voice Translation project">
+          <div class="project-card__top">
+            <span class="project-card__num">01</span>
+            <span class="project-card__kind">Personal</span>
+          </div>
+          <h3 class="project-card__title">Multilingual Voice Translation &amp; Voice Cloning</h3>
+          <p class="project-card__blurb">Speech-to-speech pipeline that translates while preserving the speaker's voice across 11 Indian languages.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">ASR</span>
+            <span class="tag">TTS</span>
+            <span class="tag">Voice Cloning</span>
+          </div>
+          <span class="project-card__cta">Open details →</span>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" data-project="adaptive-streaming" tabindex="0" role="button" aria-label="Open Adaptive Video Streaming project">
+          <div class="project-card__top">
+            <span class="project-card__num">02</span>
+            <span class="project-card__kind">Academic</span>
+          </div>
+          <h3 class="project-card__title">Adaptive Video Streaming System</h3>
+          <p class="project-card__blurb">Client–server streaming over TCP sockets with latency-based quality switching from 240p to 1080p and SSL.</p>
+          <div class="tag-row">
+            <span class="tag">Sockets</span>
+            <span class="tag">TCP</span>
+            <span class="tag">SSL</span>
+            <span class="tag">QoS</span>
+          </div>
+          <span class="project-card__cta">Open details →</span>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" data-project="knowledge-graph" tabindex="0" role="button" aria-label="Open Knowledge Graph Vault project">
+          <div class="project-card__top">
+            <span class="project-card__num">03</span>
+            <span class="project-card__kind">Academic</span>
+          </div>
+          <h3 class="project-card__title">Personal Knowledge Graph Vault</h3>
+          <p class="project-card__blurb">Normalized relational database with triggers, stored procedures, and a Streamlit GUI for CRUD + roles.</p>
+          <div class="tag-row">
+            <span class="tag">MySQL</span>
+            <span class="tag">3NF</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">SQL</span>
+          </div>
+          <span class="project-card__cta">Open details →</span>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal" data-project="smart-grid" tabindex="0" role="button" aria-label="Open Smart Grid Forecasting project">
+          <div class="project-card__top">
+            <span class="project-card__num">04</span>
+            <span class="project-card__kind">Academic</span>
+          </div>
+          <h3 class="project-card__title">NAS Smart Grid Energy Forecasting</h3>
+          <p class="project-card__blurb">Neural Architecture Search to find efficient models for smart-grid energy prediction.</p>
+          <div class="tag-row">
+            <span class="tag">NAS</span>
+            <span class="tag">ML</span>
+            <span class="tag">Forecasting</span>
+            <span class="tag">Python</span>
+          </div>
+          <span class="project-card__cta">Open details →</span>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card reveal" data-project="project-planning" tabindex="0" role="button" aria-label="Open Project Planning System">
+          <div class="project-card__top">
+            <span class="project-card__num">05</span>
+            <span class="project-card__kind">Academic</span>
+          </div>
+          <h3 class="project-card__title">Client-Centric Project Planning</h3>
+          <p class="project-card__blurb">Rule-based Spring Boot MVC system that generates plans from client constraints with risk scoring.</p>
+          <div class="tag-row">
+            <span class="tag">Spring Boot</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MVC</span>
+            <span class="tag">Design Patterns</span>
+          </div>
+          <span class="project-card__cta">Open details →</span>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card reveal" data-project="academic-analytics" tabindex="0" role="button" aria-label="Open Academic Analytics project">
+          <div class="project-card__top">
+            <span class="project-card__num">06</span>
+            <span class="project-card__kind">Academic</span>
+          </div>
+          <h3 class="project-card__title">Academic Performance Analytics</h3>
+          <p class="project-card__blurb">Analyze and predict student outcomes with a Streamlit dashboard and statistical insights.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Analytics</span>
+            <span class="tag">ML</span>
+          </div>
+          <span class="project-card__cta">Open details →</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section skills">
+      <div class="section__head reveal">
+        <p class="section__index">04</p>
+        <h2 class="section__title">Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-block reveal">
+          <h3>Languages</h3>
+          <ul>
+            <li>C</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>HTML / CSS / JS</li>
+          </ul>
+        </div>
+        <div class="skill-block reveal">
+          <h3>Concepts</h3>
+          <ul>
+            <li>Data Structures</li>
+            <li>OOP</li>
+            <li>Socket Programming</li>
+            <li>Databases &amp; SQL</li>
+          </ul>
+        </div>
+        <div class="skill-block reveal">
+          <h3>Tools</h3>
+          <ul>
+            <li>Streamlit</li>
+            <li>MySQL</li>
+            <li>Spring Boot</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="skill-block reveal">
+          <h3>Beyond code</h3>
+          <ul>
+            <li>Communication</li>
+            <li>Critical thinking</li>
+            <li>Leadership</li>
+            <li>Dance Club @ PES</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact">
+      <div class="section__head reveal">
+        <p class="section__index">05</p>
+        <h2 class="section__title">Contact</h2>
+      </div>
+
+      <div class="contact__panel reveal">
+        <p class="contact__lead">
+          Want to talk about a role, a project, or just say hi?
+          Reach out — I'm happy to connect.
+        </p>
+        <div class="contact__links">
+          <a class="contact-link" data-link="email" href="mailto:dhanyaprabhu05@gmail.com">
+            <span class="contact-link__label">Email</span>
+            <span class="contact-link__value">dhanyaprabhu05@gmail.com</span>
+          </a>
+          <a class="contact-link" data-link="linkedin" href="https://www.linkedin.com/in/dhanya-prabhu-450805349" target="_blank" rel="noopener">
+            <span class="contact-link__label">LinkedIn</span>
+            <span class="contact-link__value">dhanya-prabhu</span>
+          </a>
+          <!-- Appears when githubProfile is set in js/config.js -->
+          <a class="contact-link is-hidden" data-link="github-profile" href="#" target="_blank" rel="noopener">
+            <span class="contact-link__label">GitHub</span>
+            <span class="contact-link__value">Profile</span>
+          </a>
+          <a class="contact-link" href="Resume.pdf" target="_blank" rel="noopener">
+            <span class="contact-link__label">Resume</span>
+            <span class="contact-link__value">Download PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Dhanya Prabhu · Built with care</p>
+    <p class="site-footer__hint">Static site — works offline, on GitHub Pages, Vercel, or Netlify.</p>
+  </footer>
+
+  <!-- ========== PROJECT DETAIL MODAL ==========
+       One panel per project. id on .modal__panel must match data-project.
+       GitHub button: class="js-github-btn" + data-project="same-id"
+       JS fills href from config.js when you add a URL.
+  ========== -->
+  <div class="modal" id="project-modal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" aria-label="Close" data-close-modal>&times;</button>
+
+      <div class="modal__panels">
+        <!-- voice-cloning -->
+        <div class="modal__panel" data-panel="voice-cloning" hidden>
+          <p class="modal__kind">Personal Project</p>
+          <h2 id="modal-title" class="modal__title">Multilingual Voice Translation &amp; Voice Cloning</h2>
+          <p class="modal__overview">
+            An AI pipeline for speech-to-speech translation that preserves the original speaker's voice,
+            built on open-source multilingual models spanning 11 Indian languages.
+          </p>
+
+          <h3 class="modal__h">Architecture</h3>
+          <pre class="flow">Speech Input
+    ↓
+  ASR (speech → text)
+    ↓
+  Translation
+    ↓
+  Voice Cloning + TTS
+    ↓
+Speech Output (same speaker)</pre>
+
+          <h3 class="modal__h">What I built</h3>
+          <ul>
+            <li>End-to-end text-to-speech pipeline integrating cloning, translation, and multilingual synthesis.</li>
+            <li>Modular design so new languages / models can be swapped in without rewriting the whole stack.</li>
+            <li>Focus on keeping speaker identity intact across language switches.</li>
+          </ul>
+
+          <h3 class="modal__h">Tech</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Hugging Face</span>
+            <span class="tag">ASR</span>
+            <span class="tag">Translation</span>
+            <span class="tag">TTS</span>
+            <span class="tag">Voice Cloning</span>
+          </div>
+
+          <h3 class="modal__h">Challenges</h3>
+          <ul>
+            <li>Maintaining speaker characteristics after translation</li>
+            <li>Handling multilingual speech cleanly</li>
+            <li>Keeping the pipeline modular for future models</li>
+          </ul>
+
+          <!-- GITHUB: paste URL in js/config.js under projects["voice-cloning"] -->
+          <a class="btn btn--primary js-github-btn is-hidden" data-project="voice-cloning" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <p class="modal__soon js-github-soon" data-project="voice-cloning">GitHub link coming soon — add it in <code>js/config.js</code></p>
+        </div>
+
+        <!-- adaptive-streaming -->
+        <div class="modal__panel" data-panel="adaptive-streaming" hidden>
+          <p class="modal__kind">Academic Project</p>
+          <h2 class="modal__title">Adaptive Video Streaming System</h2>
+          <p class="modal__overview">
+            A client–server video streaming system using TCP sockets with real-time chunk transmission
+            and latency-based adaptive quality (240p–1080p), secured with SSL.
+          </p>
+
+          <h3 class="modal__h">Architecture</h3>
+          <pre class="flow">Client
+  ↕  TCP + SSL
+Server
+  ↓
+Chunk-based stream
+  ↓
+Latency monitor → quality switch (240p … 1080p)</pre>
+
+          <h3 class="modal__h">What I built</h3>
+          <ul>
+            <li>Socket-based streaming with chunked transmission for smoother playback.</li>
+            <li>Adaptive bitrate logic driven by measured latency.</li>
+            <li>SSL encryption for secure client–server communication.</li>
+          </ul>
+
+          <h3 class="modal__h">Tech</h3>
+          <div class="tag-row">
+            <span class="tag">C / Python</span>
+            <span class="tag">TCP Sockets</span>
+            <span class="tag">SSL</span>
+            <span class="tag">Adaptive Streaming</span>
+          </div>
+
+          <a class="btn btn--primary js-github-btn is-hidden" data-project="adaptive-streaming" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <p class="modal__soon js-github-soon" data-project="adaptive-streaming">GitHub link coming soon — add it in <code>js/config.js</code></p>
+        </div>
+
+        <!-- knowledge-graph -->
+        <div class="modal__panel" data-panel="knowledge-graph" hidden>
+          <p class="modal__kind">Academic Project</p>
+          <h2 class="modal__title">Personal Knowledge Graph Vault</h2>
+          <p class="modal__overview">
+            A normalized (3NF) relational database for interconnected entities, exposed through a
+            Streamlit GUI with CRUD operations and role-based access.
+          </p>
+
+          <h3 class="modal__h">Highlights</h3>
+          <ul>
+            <li>Schema designed to 3NF for clean, interconnected data.</li>
+            <li>Triggers, stored procedures, and complex SQL (joins, aggregates, nested queries).</li>
+            <li>Streamlit front-end for day-to-day use with role-based access control.</li>
+          </ul>
+
+          <h3 class="modal__h">Tech</h3>
+          <div class="tag-row">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">RBAC</span>
+          </div>
+
+          <a class="btn btn--primary js-github-btn is-hidden" data-project="knowledge-graph" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <p class="modal__soon js-github-soon" data-project="knowledge-graph">GitHub link coming soon — add it in <code>js/config.js</code></p>
+        </div>
+
+        <!-- smart-grid -->
+        <div class="modal__panel" data-panel="smart-grid" hidden>
+          <p class="modal__kind">Academic Project</p>
+          <h2 class="modal__title">NAS-Based Smart Grid Energy Forecasting</h2>
+          <p class="modal__overview">
+            Energy forecasting for smart grids using Neural Architecture Search to explore and select
+            efficient model architectures automatically.
+          </p>
+
+          <h3 class="modal__h">Highlights</h3>
+          <ul>
+            <li>Processed datasets and improved prediction performance for grid applications.</li>
+            <li>Explored architecture optimization techniques for efficient model selection.</li>
+            <li>Connected NAS research ideas to a practical forecasting problem.</li>
+          </ul>
+
+          <h3 class="modal__h">Tech</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">NAS</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Forecasting</span>
+          </div>
+
+          <a class="btn btn--primary js-github-btn is-hidden" data-project="smart-grid" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <p class="modal__soon js-github-soon" data-project="smart-grid">GitHub link coming soon — add it in <code>js/config.js</code></p>
+        </div>
+
+        <!-- project-planning -->
+        <div class="modal__panel" data-panel="project-planning" hidden>
+          <p class="modal__kind">Academic Project</p>
+          <h2 class="modal__title">Client-Centric Software Project Planning</h2>
+          <p class="modal__overview">
+            A rule-based system that generates project plans from client inputs and constraints,
+            with risk analysis and alignment scoring — built as a Spring Boot MVC app on MySQL.
+          </p>
+
+          <h3 class="modal__h">Highlights</h3>
+          <ul>
+            <li>End-to-end workflow from client constraints to generated plan.</li>
+            <li>Risk analysis and alignment scoring layered on top of planning rules.</li>
+            <li>Design patterns for a scalable, maintainable architecture.</li>
+          </ul>
+
+          <h3 class="modal__h">Tech</h3>
+          <div class="tag-row">
+            <span class="tag">Java</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">MVC</span>
+            <span class="tag">MySQL</span>
+          </div>
+
+          <a class="btn btn--primary js-github-btn is-hidden" data-project="project-planning" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <p class="modal__soon js-github-soon" data-project="project-planning">GitHub link coming soon — add it in <code>js/config.js</code></p>
+        </div>
+
+        <!-- academic-analytics -->
+        <div class="modal__panel" data-panel="academic-analytics" hidden>
+          <p class="modal__kind">Academic Project</p>
+          <h2 class="modal__title">Academic Performance Analytics System</h2>
+          <p class="modal__overview">
+            A system to analyze and predict student performance from academic data, with a Streamlit
+            dashboard for processing, visualization, and insight generation.
+          </p>
+
+          <h3 class="modal__h">Highlights</h3>
+          <ul>
+            <li>Backend + Streamlit dashboard for data processing and visualization.</li>
+            <li>Statistical analysis to surface patterns in academic outcomes.</li>
+            <li>Prediction-oriented pipeline on top of historical academic data.</li>
+          </ul>
+
+          <h3 class="modal__h">Tech</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Analytics</span>
+            <span class="tag">Visualization</span>
+          </div>
+
+          <a class="btn btn--primary js-github-btn is-hidden" data-project="academic-analytics" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <p class="modal__soon js-github-soon" data-project="academic-analytics">GitHub link coming soon — add it in <code>js/config.js</code></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts: config first (links), then main (behavior) -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
